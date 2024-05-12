@@ -1,0 +1,3 @@
+![openAI-chat-gpt-1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5dbd805e-e91e-4107-b613-847389bd8d78)
+
+![Blackbox-ai-01-01-01-scaled](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/733497db-d78b-4415-89e8-6f41fd022eeb)
