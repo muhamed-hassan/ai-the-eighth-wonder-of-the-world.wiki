@@ -17,3 +17,25 @@
 ![dbjkcpw-a8a77964-6135-4f77-9eb3-c37d551f1a38](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/60b56862-6642-487c-b10a-f69a0bcca3e5)
 
 ![de5x92u-41097aa7-4922-4710-a655-6ba43b1b0c48](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/c806bc36-69e0-4f7b-a967-2125753e6b41)
+
+***
+
+![edgar-sargsyan_3](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/4ef03921-1bfa-444d-a095-21e5a7af018f)
+
+![f209e4ae-a832-4c5b-9264-0f2ed3a46fd1_1834x1452](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/a596ec52-2965-4618-8b74-0adc23c7fb27)
+
+![game-development-mfa-shuyi-chu-concept-art](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/b0691a87-d4a3-46a2-a897-559fb9e26479)
+
+![game-dev-story-header](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/430dd3bd-8a09-4d68-bf7f-b21555143cb5)
+
+![gotcha_by_tsaoshin_d89617c-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/405d10ab-73c4-44f9-9e7f-b6d3f862cf89)
+
+![HeroImage-8e7f7ffa2d46142a028e](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/af3778ba-1ffa-48e5-888d-0823dbca437d)
+
+![image_9_6](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/8c2bc12c-6c12-4057-8c15-cf6f7e0b4110)
+
+![image-10](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/6c1e3760-4b55-4595-be95-27934139221b)
+
+![In-Body-1-Career-in-Game-Development](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/94c52718-d24e-4ee5-b63e-f48a3c2504f2)
+
+![indie-game-dev-3](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/68578833-d057-4ade-b3a6-98383e27a3e6)
