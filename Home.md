@@ -13,3 +13,10 @@
 ![878df241-1696-48e3-8d5f-12aa7105cbca_best+chatbots+for+website](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/b8141372-ebfc-4307-be90-3c3602e9f62a)
 
 ![Chatterbot-Build-a-Chatbot-With-Python_Watermarked](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/e577e45e-6e28-4480-95fa-82de260542ea)
+
+***
+
+![giphy](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/11b6f3f5-8ca9-46ca-9416-2155b585f6e2)
+
+![giphy (1)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/caab4be2-af80-4d00-992d-f3c59edc37c0)
+
