@@ -20,3 +20,6 @@
 
 ![giphy (1)](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/caab4be2-af80-4d00-992d-f3c59edc37c0)
 
+![3061129](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/8ffba707-8cf0-47e4-a417-dcf33e8a9b85)
+
+
