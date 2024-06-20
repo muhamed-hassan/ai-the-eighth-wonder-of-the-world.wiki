@@ -1,3 +1,13 @@
+![giphy2](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/755e8778-3805-49e2-ab90-28fc8ca0a3d6)
+
+![giphy1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/334fd242-6b6d-463d-bcaa-0da8dd0cc108)
+
+![200](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/c9cfbcb0-362e-40b6-b6f3-878548bd7456)
+
+![giphy](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/13d9bbe5-15cd-424b-a59a-0d79f093d6f2)
+
+***
+
 ![AI (Artificial Intelligence)-roadmap](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/cc55de5a-ab5c-4854-b0ee-69ca7ba74bc6)
 
 ![ai-data-scientist_page-0001](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5db276fb-5487-4ba9-9e72-66a220bb9510)
