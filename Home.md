@@ -26,6 +26,20 @@
 
 ![Chatterbot-Build-a-Chatbot-With-Python_Watermarked](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/e577e45e-6e28-4480-95fa-82de260542ea)
 
+![Risk-management-strategies-and-processes-min](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/446da3bd-e38c-4824-b994-43eda167076b)
+
+![0_ef8JZExpo_4Ducpt](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/34c92743-b401-45d8-a6b1-817c0629fbd3)
+
+![1700056698373](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/6b5554cf-b3aa-4163-8193-24501209add7)
+
+![AI roadmap](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/81a7a348-450e-4644-8ee9-b099fa457e76)
+
+![GNyUqHOXoAA95y3](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/d22bacec-d1f8-4bac-ac87-e79351de45dc)
+
+![GOV-3QOXcAA0Js0](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/6908797d-6afc-4c4c-94ca-5132be0899c2)
+
+![oprt1rwplmqc1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5966fae5-d8e4-4cd6-a003-a74aaa0da744)
+
 ***
 
 ![giphy](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/11b6f3f5-8ca9-46ca-9416-2155b585f6e2)
