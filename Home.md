@@ -22,6 +22,8 @@
 
 ![Blackbox-ai-01-01-01-scaled](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/733497db-d78b-4415-89e8-6f41fd022eeb)
 
+![ddfa78ca6cb9f26780ab5f9e5a90c726](https://github.com/user-attachments/assets/9066b830-5e01-42e4-be3e-d01503f23abd)
+
 ![game-developer-1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/add653ac-2584-40b0-9e5c-7bd645dcac3f)
 
 ![eae1efa4-157c-4512-9f94-2d4873fe9ce0_best+chatbot+alternatives](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/adc1d517-ae66-4bd1-aa11-217b42bb0721)
