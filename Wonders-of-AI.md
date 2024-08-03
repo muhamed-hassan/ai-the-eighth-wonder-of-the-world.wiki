@@ -18,3 +18,15 @@
 
 ![red_guardian_by_tainteddollart_dhdbqwc](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/2a618e21-d13c-44d4-a86f-46694048fd1d)
 
+***
+***
+
+![giphy](https://github.com/user-attachments/assets/2a395e83-6b4e-462c-abdf-f7ad61b8e4dd)
+
+![giphy-1](https://github.com/user-attachments/assets/2509d3b5-f1e4-49fd-8890-54803d01f5ad)
+
+![giphy-2](https://github.com/user-attachments/assets/a293c483-fa57-4445-80d8-675e17586d5d)
+
+![giphy-3](https://github.com/user-attachments/assets/dfbddc9e-2c0a-4776-9b09-d7418fd7389d)
+
+![giphy-4](https://github.com/user-attachments/assets/56f6bd0c-3155-4bfa-90f0-d26ae6229645)
