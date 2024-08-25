@@ -1,1 +1,3 @@
 # What is a [miracle](https://en.wikipedia.org/wiki/Applicant_tracking_system) that can fucken deceive graduates instead of sending them the `job-letter` directly from the fucken [`ministry-of-manpower`](https://github.com/muhamed-hassan/hiring-system-example) ???!!!
+
+## Ask yourself, Do recruiters have a brain OR even have a fake bachelor-degree / vocational-education-degree to contribute in this interface of money-laundering that belongs to [thieves](https://github.com/muhamed-hassan/safe_planet/wiki) as mentioned before ?!!! 
