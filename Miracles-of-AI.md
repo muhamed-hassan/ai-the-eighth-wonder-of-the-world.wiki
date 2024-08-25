@@ -1,0 +1,1 @@
+# What is a [miracle](https://en.wikipedia.org/wiki/Applicant_tracking_system) that can fucken deceive graduates instead of sending them the `job-letter` directly from the fucken [`ministry-of-manpower`](https://github.com/muhamed-hassan/hiring-system-example) ???!!!
