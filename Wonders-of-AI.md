@@ -21,6 +21,14 @@
 ***
 ***
 
+![Hindus](https://github.com/user-attachments/assets/dd9261f2-2c3d-40ba-b511-e83fc646ab71)
+
+![3b5def59830decbf69f365f165444f3f cow-header](https://github.com/user-attachments/assets/13a50818-2c1f-439d-a96e-2b965fc5c6f5)
+
+![20160207_gods-in-cow](https://github.com/user-attachments/assets/29e7f62d-91ac-436e-9dc3-d4f2934cce75)
+
+![gau-pujajfif](https://github.com/user-attachments/assets/4fd30f13-3b3f-4732-bc3e-0a91a83cd6d4)
+
 ![giphy](https://github.com/user-attachments/assets/2a395e83-6b4e-462c-abdf-f7ad61b8e4dd)
 
 ![giphy-1](https://github.com/user-attachments/assets/2509d3b5-f1e4-49fd-8890-54803d01f5ad)
