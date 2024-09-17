@@ -10,7 +10,7 @@
 
 ![divinebeauty__3__by_ashxtrem_dhdctdo-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/39406cab-ee57-4a5f-bfae-522f1c3168a9)
 
-![event_horizon_by_draconyxyt_dhdlf7f](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/a26675b8-cd46-4514-8b1f-fc28feb09e61)
+![6_by_yantotukamartco_di6i5et-pre](https://github.com/user-attachments/assets/0dca18bb-e67f-4aa4-bc52-72f3eea1b30a)
 
 ![fantasy_desktop_wallpaper_03332_by_grimwalds_ai_fantasy_dhcvpwd-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/a553ec82-71b2-491b-9f73-e459f3f42926)
 
