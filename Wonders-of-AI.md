@@ -1,4 +1,6 @@
-![apocalypse_skull_girl_by_dark_mind_x_dgvr50o-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/3d49b744-7248-465a-b4ef-db569bf28621)
+![supergirl_11_by_mummyaman_di5gbju-414w-2x](https://github.com/user-attachments/assets/8c8718e6-6432-4236-a6b6-eec8d694e4af)
+
+![women_tall_female_dominated_planet_amazons_biceps__by_pacificstrengthy_di4fosi-pre](https://github.com/user-attachments/assets/8c1f96da-8f0b-4131-924d-8f3bc9a83b22)
 
 ![dhdjrvp-a4a1371e-4f30-4db7-bd32-75ed9c5ef4cc](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/d8444bcd-cea5-4d13-b299-21eeae6245f8)
 
@@ -13,8 +15,6 @@
 ![fantasy_desktop_wallpaper_03332_by_grimwalds_ai_fantasy_dhcvpwd-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/a553ec82-71b2-491b-9f73-e459f3f42926)
 
 ![freedom_to_love_by_cage_mind_dhdn5l0u](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/46f138dc-9a56-43f4-b979-2836b7ce85e8)
-
-![lizard_illustration__5__by_anavrin_ai_dhd8osu-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/e31ef918-38a4-41b4-9ed3-0cd1fc77c121)
 
 ![red_guardian_by_tainteddollart_dhdbqwc](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/2a618e21-d13c-44d4-a86f-46694048fd1d)
 
