@@ -21,7 +21,7 @@
 ***
 ***
 
-# Hindus creatures who eat and drink shit 💩 ☠
+# [Hindus creatures who eat and drink shit 💩 ☠](https://en.wikipedia.org/wiki/Uncontacted_peoples)
 
 ![Hindus](https://github.com/user-attachments/assets/dd9261f2-2c3d-40ba-b511-e83fc646ab71)
 
