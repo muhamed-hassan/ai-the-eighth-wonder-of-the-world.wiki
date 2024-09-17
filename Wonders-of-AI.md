@@ -6,7 +6,7 @@
 
 ![a_piece_where_music_s_essence__the_vibrancy_by_maxleron_dhctell-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/f779a350-ed86-49a0-9132-d2287d55b5f7)
 
-![dhdvmsj-3ee3404f-9005-4a2a-92e6-08e54a922434](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/a1576d31-7ecf-4c17-aec6-c86e2785aebe)
+![a_joker_thing_by_ajaxtrap_di5qzg1-pre](https://github.com/user-attachments/assets/cb19a897-6d2d-415e-9da5-a25229a81284)
 
 ![divinebeauty__3__by_ashxtrem_dhdctdo-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/39406cab-ee57-4a5f-bfae-522f1c3168a9)
 
