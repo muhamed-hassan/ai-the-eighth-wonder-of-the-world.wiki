@@ -21,6 +21,8 @@
 ***
 ***
 
+# Hindus creatures who eat and drink shit 💩 ☠
+
 ![Hindus](https://github.com/user-attachments/assets/dd9261f2-2c3d-40ba-b511-e83fc646ab71)
 
 ![3b5def59830decbf69f365f165444f3f cow-header](https://github.com/user-attachments/assets/13a50818-2c1f-439d-a96e-2b965fc5c6f5)
