@@ -43,7 +43,7 @@
 
 ![gau-pujajfif](https://github.com/user-attachments/assets/4fd30f13-3b3f-4732-bc3e-0a91a83cd6d4)
 
-![giphy](https://github.com/user-attachments/assets/2a395e83-6b4e-462c-abdf-f7ad61b8e4dd)
+![giphy0](https://github.com/user-attachments/assets/2a395e83-6b4e-462c-abdf-f7ad61b8e4dd)
 
 ![giphy-1](https://github.com/user-attachments/assets/2509d3b5-f1e4-49fd-8890-54803d01f5ad)
 
@@ -52,3 +52,7 @@
 ![giphy-3](https://github.com/user-attachments/assets/dfbddc9e-2c0a-4776-9b09-d7418fd7389d)
 
 ![giphy-4](https://github.com/user-attachments/assets/56f6bd0c-3155-4bfa-90f0-d26ae6229645)
+
+![giphy](https://github.com/user-attachments/assets/4242af6c-43aa-43df-aecb-c8d8f3f5cf44)
+
+![the-bollywood-dance-scene-in-never-have-i-ever-is-a-hollywoo](https://github.com/user-attachments/assets/d3ce152c-72db-41de-86fd-12ee534c6e2b)
