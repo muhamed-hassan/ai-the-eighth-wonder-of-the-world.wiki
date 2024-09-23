@@ -23,6 +23,8 @@
 
 # [Hindus creatures who eat and drink shit 💩 ☠](https://en.wikipedia.org/wiki/Uncontacted_peoples) and how they are found in [India](https://en.wikipedia.org/wiki/India):
 
+![369701839-d6b5295c-80de-4ba2-8936-bdcfb839037a](https://github.com/user-attachments/assets/da6c85a8-400c-4dc5-ad97-5f7f05524c40)
+
 ![Hindus](https://github.com/user-attachments/assets/dd9261f2-2c3d-40ba-b511-e83fc646ab71)
 
 ![Z7WSPNQWZJLG7LRW6UFT2WZCAE](https://github.com/user-attachments/assets/61ee3965-b625-47f2-b381-463d498e7e23)
