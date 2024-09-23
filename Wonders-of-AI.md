@@ -58,3 +58,6 @@
 ![giphy](https://github.com/user-attachments/assets/4242af6c-43aa-43df-aecb-c8d8f3f5cf44)
 
 ![the-bollywood-dance-scene-in-never-have-i-ever-is-a-hollywoo](https://github.com/user-attachments/assets/d3ce152c-72db-41de-86fd-12ee534c6e2b)
+
+![isis-india-afghanistan-iskp-central-asia](https://github.com/user-attachments/assets/41a9553e-c206-4b55-97e0-4f466f51a111)
+
