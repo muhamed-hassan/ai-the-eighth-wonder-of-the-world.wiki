@@ -1,5 +1,9 @@
 # [The fucken mission critical industry:](https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games) 
 
+![1_3Rv4KFuTU5IJxCvhY_-tsA](https://github.com/user-attachments/assets/ac9d53f7-e5ad-4624-8982-de635feb0602)
+
+![phpaunvkx](https://github.com/user-attachments/assets/b1cf055b-f293-483b-a781-f6226853a186)
+
 ![1_NXKxy9U-kYxiYk786dsOvA](https://github.com/user-attachments/assets/542167c7-a198-480b-910c-f0f169757176)
 
 ![bbb](https://github.com/user-attachments/assets/4783b180-618d-45d2-bfb7-7de9110d3607)
