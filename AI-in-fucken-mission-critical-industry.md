@@ -1,0 +1,9 @@
+# [The fucken mission critical industry:](https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games) 
+
+![1_NXKxy9U-kYxiYk786dsOvA](https://github.com/user-attachments/assets/542167c7-a198-480b-910c-f0f169757176)
+
+![bbb](https://github.com/user-attachments/assets/4783b180-618d-45d2-bfb7-7de9110d3607)
+
+![canvas-print-pac-man-maze-i163681](https://github.com/user-attachments/assets/5a4752d1-b903-436e-97d5-5bd4a28eceb6)
+
+![sudoku-game-set-with-answers-medium-difficulty-vector](https://github.com/user-attachments/assets/20696440-8f30-4cc2-87b5-2ffd5d81dfa7)
