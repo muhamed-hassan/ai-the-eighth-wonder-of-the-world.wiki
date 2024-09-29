@@ -68,8 +68,6 @@
 
 ![476868](https://github.com/user-attachments/assets/a09351fe-6917-4a43-99e0-68e700ad1cb0)
 
-![b1a4509d48cebe387f5aae4d5728a8c8 4](https://github.com/user-attachments/assets/5e6e999a-29bc-4da0-b96d-e39eebca0737)
-
 ![bb9a19df4f353a5f9fc649668b119d97 7](https://github.com/user-attachments/assets/6142496c-b665-466d-b473-be27640e37bd)
 
 ![Promotion_E03_battameez_Prachi Lengare](https://github.com/user-attachments/assets/88725d92-3ec2-4a93-912b-bd7e28279090)
@@ -77,6 +75,4 @@
 ![14](https://github.com/user-attachments/assets/f79d79a0-448b-4a7c-905b-4ac6012d986e)
 
 ![382c39b912f90fc9fb74348f5491952d 30](https://github.com/user-attachments/assets/031b4cf0-bd2b-4ae0-b610-724b93d89951)
-
-![1280x720 c](https://github.com/user-attachments/assets/519b2f00-ea2b-4991-a63f-1ba80ebb747d)
 
