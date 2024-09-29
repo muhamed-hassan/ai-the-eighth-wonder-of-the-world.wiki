@@ -1,1 +1,1 @@
-# What is [bleeding-edge in dictionary](https://www.dictionary.com/browse/bleeding-edge) and what the fuck we got from fucken AI?
+# What is [bleeding-edge in dictionary](https://www.dictionary.com/browse/bleeding-edge) and what the fuck we got from [fucken AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india)?
