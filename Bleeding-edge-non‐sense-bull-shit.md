@@ -1,3 +1,3 @@
 # What is [bleeding-edge in dictionary](https://www.dictionary.com/browse/bleeding-edge) and what the fuck we got from [fucken AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india)?
 
-### FYA / FYI: Those things coined the miserable word AI as full-stack developer word to recycle fake money from them into the local economy per country.
+### `FYA / FYI:` Those things coined the miserable word AI as full-stack developer word to recycle fake money from them into the local economy per country.
