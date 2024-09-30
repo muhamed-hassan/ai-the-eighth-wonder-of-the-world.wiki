@@ -13,3 +13,8 @@
 ![canvas-print-pac-man-maze-i163681](https://github.com/user-attachments/assets/5a4752d1-b903-436e-97d5-5bd4a28eceb6)
 
 ![sudoku-game-set-with-answers-medium-difficulty-vector](https://github.com/user-attachments/assets/20696440-8f30-4cc2-87b5-2ffd5d81dfa7)
+
+***
+***
+
+How the fuck you can use AI to generate real fucken porn while you actually fetch them from some cloud-storage somewhere to be displayed to users, why the fuck you deceive people about AI ambiguous term. Do we fucken need this bullshit as a life need ???!
