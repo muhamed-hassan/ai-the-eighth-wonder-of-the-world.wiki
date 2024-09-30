@@ -30,3 +30,7 @@ How the fuck you can use AI to generate real fucken porn while you actually fetc
 * [AI pornjourney](https://pornjourney.ai/)
 
 * [AI offrobe](https://offrobe.com/)
+
+![7f72412b-0427-4047-868b-0de71dc2b9c5](https://github.com/user-attachments/assets/ecafb34c-925f-4232-9dee-f6dbe799b53f)
+
+![81ndvaMZlvL _AC_SL1050_](https://github.com/user-attachments/assets/50a3a8cd-c3ae-481a-83fb-89711c2c1d32)
