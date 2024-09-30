@@ -18,3 +18,15 @@
 ***
 
 How the fuck you can use AI to generate real fucken porn while you actually fetch them from some cloud-storage somewhere to be displayed to users, why the fuck you deceive people about AI ambiguous term. Do we fucken need this bullshit as a life need ???!
+
+### Samples on this bullshit:
+
+* [AI pornpen](https://pornpen.ai/)
+
+* [AI pornderful](https://pornderful.ai/)
+
+* [AI pornx](https://pornx.ai/)
+
+* [AI pornjourney](https://pornjourney.ai/)
+
+* [AI offrobe](https://offrobe.com/)
