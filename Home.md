@@ -54,4 +54,35 @@
 
 ![3061129](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/8ffba707-8cf0-47e4-a417-dcf33e8a9b85)
 
+***
+
+![GettyImages-185733537-5b51446046e0fb00378bc660](https://github.com/user-attachments/assets/14c7526f-6b71-49ff-acca-d3efe6758404)
+
+![Kailasanathar Temple](https://github.com/user-attachments/assets/71d876a9-8f71-4644-b3d9-48ba9a9852f4)
+
+![Kamakhya_Temple,_Guwahati](https://github.com/user-attachments/assets/5038f802-972e-470b-b30b-571241ca88e3)
+
+![Laxminarayan_Temple_in_New_Delhi_03-2016](https://github.com/user-attachments/assets/4e4ab517-3db7-449a-bd25-d90224f6beb5)
+
+![licensed-image](https://github.com/user-attachments/assets/03dcdc5f-abd1-424b-9651-7882b3eb3d63)
+
+![mahabodhi](https://github.com/user-attachments/assets/ac175a28-e7c7-45a9-8e70-b3135774abf8)
+
+![page_nagyal_india_tibet_longlife_prayers-1647315214291_1200x](https://github.com/user-attachments/assets/d2916e85-a314-48e2-aa9e-5fe1cf42a000)
+
+![rameswaram-temple-1656167436_f2c551193bb7d4bc6f70](https://github.com/user-attachments/assets/27e9fa1c-d4f7-4e08-ba4b-7e0afbb59113)
+
+![Ranganathaswamy_temple_tiruchirappalli](https://github.com/user-attachments/assets/8e967cac-2845-4ece-b1cc-cb3a050acd44)
+
+![Somanath_mandir_(cropped)](https://github.com/user-attachments/assets/303d14e2-4ae1-4706-ab43-d913358c6975)
+
+![Yamunotri-Temple](https://github.com/user-attachments/assets/8b2aa83d-2308-4d5e-ac44-cbfc06f59a58)
+
+![1200px-Pashupatinath_Temple-2020](https://github.com/user-attachments/assets/5eacda8a-51f2-4a07-8cd5-8faab85c5eef)
+
+![113479430-56a3c1445f9b58b7d0d39a59](https://github.com/user-attachments/assets/7dd62c75-e424-4011-9911-4a859fa31fd4)
+
+![cover](https://github.com/user-attachments/assets/d935d63d-06a8-4e92-8060-d273415aac3f)
+
+![DEOHhBHVoAEhtLa](https://github.com/user-attachments/assets/347caf15-6c3d-4cd9-b79f-e13a2fb5bd0d)
 
