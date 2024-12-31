@@ -7,3 +7,23 @@
 ![giphy-2](https://github.com/user-attachments/assets/96417a4c-b6b6-4e6b-a46b-348b9e860868)
 
 ![200](https://github.com/user-attachments/assets/768b9c4f-0b52-4608-b231-09950c7e98f2)
+
+![Fusion Strategy - How Real-Time Data and AI Will Power the Industrial Future](https://github.com/user-attachments/assets/0769cde8-fceb-4d6e-98ac-3196d633c177)
+
+![Handbook of Research on AI and ML for Intelligent Machines and Systems](https://github.com/user-attachments/assets/b63d2c60-35be-4c21-9386-966b111db69d)
+
+![Interpretable AI - Building explainable machine learning systems](https://github.com/user-attachments/assets/22005f9d-7bac-48aa-972f-433db810fceb)
+
+![Introduction to Agentic AI - A practical handbook for beginners](https://github.com/user-attachments/assets/567e279c-0527-4c15-95ec-61144b8bd81e)
+
+![The Worlds I See - Curiosity, Exploration, and Discovery at the Dawn of AI](https://github.com/user-attachments/assets/6ee3dd65-595c-4648-9dd6-10942defc99c)
+
+![AI 2041 - Ten Visions for Our Future](https://github.com/user-attachments/assets/2202dcf4-104a-4c78-9d48-8d86aab20b87)
+
+![AI and the Boardroom - Insights into Governance, Strategy, and the Responsible Adoption of AI](https://github.com/user-attachments/assets/5f77da68-31aa-440e-90d9-db834bc03a8d)
+
+![Code Dependent - Living in the Shadow of AI](https://github.com/user-attachments/assets/930dd81f-7f6a-4d9a-87f3-d195ab74a9b8)
+
+![Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications](https://github.com/user-attachments/assets/e097d594-1e67-44fa-9398-f6502c1c78e6)
+
+![Distributed Intelligence - Building an autonomous tech ecosystem with AI, blockchain, IoT and green energy](https://github.com/user-attachments/assets/61ae32ca-c518-4bc4-8223-75b8492f6da5)
