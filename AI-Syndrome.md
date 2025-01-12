@@ -27,3 +27,6 @@
 ![Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications](https://github.com/user-attachments/assets/e097d594-1e67-44fa-9398-f6502c1c78e6)
 
 ![Distributed Intelligence - Building an autonomous tech ecosystem with AI, blockchain, IoT and green energy](https://github.com/user-attachments/assets/61ae32ca-c518-4bc4-8223-75b8492f6da5)
+
+![51380c5857050069e9191beff9233ad3](https://github.com/user-attachments/assets/a83f51cd-e4d6-4935-9c70-f5bbfcfdba17)
+
