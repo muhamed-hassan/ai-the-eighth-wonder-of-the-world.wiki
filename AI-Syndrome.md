@@ -8,6 +8,8 @@
 
 ![200](https://github.com/user-attachments/assets/768b9c4f-0b52-4608-b231-09950c7e98f2)
 
+# scientists of the planet who got all the knowledge that we do not know anything about it till now:
+
 ![Fusion Strategy - How Real-Time Data and AI Will Power the Industrial Future](https://github.com/user-attachments/assets/0769cde8-fceb-4d6e-98ac-3196d633c177)
 
 ![Handbook of Research on AI and ML for Intelligent Machines and Systems](https://github.com/user-attachments/assets/b63d2c60-35be-4c21-9386-966b111db69d)
