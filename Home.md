@@ -48,6 +48,8 @@
 
 ![oprt1rwplmqc1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5966fae5-d8e4-4cd6-a003-a74aaa0da744)
 
+![Untitxled](https://github.com/user-attachments/assets/5aeb17db-f07d-4c53-bd9f-a56250db150a)
+
 ***
 
 ![giphy](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/11b6f3f5-8ca9-46ca-9416-2155b585f6e2)
