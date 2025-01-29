@@ -8,7 +8,7 @@
 
 ![200](https://github.com/user-attachments/assets/768b9c4f-0b52-4608-b231-09950c7e98f2)
 
-# scientists of the planet who got all the knowledge that we do not know anything about it till now: ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
+# [scientists of the planet who got all the knowledge that we do not know anything about it till now:](https://en.wikipedia.org/wiki/Artificial_intelligence) ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ![Fusion Strategy - How Real-Time Data and AI Will Power the Industrial Future](https://github.com/user-attachments/assets/0769cde8-fceb-4d6e-98ac-3196d633c177)
 
