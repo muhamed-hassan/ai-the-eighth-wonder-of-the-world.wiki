@@ -33,3 +33,5 @@
 # [Why the hell they bother themselves and made a non-sense bullshit opensource AI book](https://en.wikibooks.org/wiki/Artificial_Intelligence) !!!??? ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ![51380c5857050069e9191beff9233ad3](https://github.com/user-attachments/assets/a83f51cd-e4d6-4935-9c70-f5bbfcfdba17)
+
+![XEffectively-Managing-Workplace-Gossip](https://github.com/user-attachments/assets/1177bd69-1cb6-4522-aac1-83dee24f4849)
