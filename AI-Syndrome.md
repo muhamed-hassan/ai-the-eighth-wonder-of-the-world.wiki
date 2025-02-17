@@ -30,6 +30,16 @@
 
 ![Distributed Intelligence - Building an autonomous tech ecosystem with AI, blockchain, IoT and green energy](https://github.com/user-attachments/assets/61ae32ca-c518-4bc4-8223-75b8492f6da5)
 
+![AI-Powered Developer](https://github.com/user-attachments/assets/0536586e-9967-4889-b084-3f978ce8fc5e)
+
+![Building explainable machine learning systems](https://github.com/user-attachments/assets/8f1c4209-8409-4f87-8919-db7e97d7b74f)
+
+![Grokking Artificial Intelligence Algorithms](https://github.com/user-attachments/assets/2dcb9fff-2a58-436b-ae45-c3901f536be9)
+
+![Serverless machine learning with AWS](https://github.com/user-attachments/assets/455dc4dc-e960-4d7a-911b-21175faf865f)
+
+![The Complete Obsolete Guide to Generative AI](https://github.com/user-attachments/assets/bd530d20-ed07-470b-8aeb-7d9be346452d)
+
 # [Why the hell they bother themselves and made a non-sense bullshit opensource AI book](https://en.wikibooks.org/wiki/Artificial_Intelligence) !!!??? ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
 ![51380c5857050069e9191beff9233ad3](https://github.com/user-attachments/assets/a83f51cd-e4d6-4935-9c70-f5bbfcfdba17)
