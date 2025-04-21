@@ -44,3 +44,4 @@
 
 ![2021-04-12-image-29](https://github.com/user-attachments/assets/f334ac51-f2aa-4897-bde1-593e35038544)
 
+![ocr-process](https://github.com/user-attachments/assets/6db77ec5-3f03-45de-a8c1-c75d94c7a550)
