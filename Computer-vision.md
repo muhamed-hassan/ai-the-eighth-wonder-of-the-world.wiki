@@ -34,3 +34,9 @@
 
 ![sheep-detection-computer-vision-1060x795](https://github.com/user-attachments/assets/d1aa472a-4a2c-44bc-b5c9-eba464da8f41)
 
+![MasterPi_5_a05a5f3e-2e01-4624-a574-c1d53bf88e77](https://github.com/user-attachments/assets/904abbe2-9d7c-45b9-a0db-e4e0edf6595f)
+
+![17-1APP](https://github.com/user-attachments/assets/f991e8ed-3b14-4e58-8a24-666b86487e19)
+
+![2021-04-12-image-29](https://github.com/user-attachments/assets/f334ac51-f2aa-4897-bde1-593e35038544)
+
