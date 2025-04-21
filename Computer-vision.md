@@ -11,3 +11,19 @@
 ![Screen_Shot_2020_12_13_at_9_41_45_AM_1_1_274d0f7845](https://github.com/user-attachments/assets/52b95a40-ad48-476d-b6f9-9c676b44a376)
 
 ![facerecognitionfromvideo](https://github.com/user-attachments/assets/b1c75bd8-04dd-4b6b-95d6-5ec6d46b3c8b)
+
+![4962](https://github.com/user-attachments/assets/7ad63c57-6e4a-4416-9c57-70694f593cae)
+
+![1661166763_Facial_Recognition_Technology_Drishti_IAS_English](https://github.com/user-attachments/assets/390ba012-88a2-4b4b-9f9f-182813a17384)
+
+![AI-is-at-the-Edge -What-does-this-mean-for-Face-Recognition-technology](https://github.com/user-attachments/assets/b2ced9c2-940e-44fb-9811-796a65029e97)
+
+![facial-recognition-surveillance-now-at-a-privacy-tipping-point_1500](https://github.com/user-attachments/assets/099c51ca-f2aa-4807-9b8b-b2c8c3d0c1b2)
+
+![shutterstock_1101332606-scaled](https://github.com/user-attachments/assets/4c3790f7-10e3-47b1-9b8c-20559cb85c88)
+
+![Why-FAE-is-not-FR-Image-1](https://github.com/user-attachments/assets/bae47c7a-7670-489a-90d4-067559920e00)
+
+![0x0-webp](https://github.com/user-attachments/assets/5c155d80-56d5-48d8-b27b-29acd2cbe1e9)
+
+![2NPWN81](https://github.com/user-attachments/assets/c9739b64-5fe6-4052-a318-ce1ec2a7d7bf)
