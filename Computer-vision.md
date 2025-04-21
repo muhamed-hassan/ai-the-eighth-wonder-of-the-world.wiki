@@ -29,3 +29,8 @@
 ![0x0-webp](https://github.com/user-attachments/assets/5c155d80-56d5-48d8-b27b-29acd2cbe1e9)
 
 ![2NPWN81](https://github.com/user-attachments/assets/c9739b64-5fe6-4052-a318-ce1ec2a7d7bf)
+
+![1_hKOIe6qyan9TpW_05H1sNw](https://github.com/user-attachments/assets/0a58ae17-e1f3-4073-b65b-306ce8a51b6a)
+
+![sheep-detection-computer-vision-1060x795](https://github.com/user-attachments/assets/d1aa472a-4a2c-44bc-b5c9-eba464da8f41)
+
