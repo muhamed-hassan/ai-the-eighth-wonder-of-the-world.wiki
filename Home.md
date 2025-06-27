@@ -46,6 +46,14 @@
 
 ![Untitxled](https://github.com/user-attachments/assets/5aeb17db-f07d-4c53-bd9f-a56250db150a)
 
+![152121827](https://github.com/user-attachments/assets/c18494f4-752c-4056-8ea6-f70d8262d84b)
+
+![230601192059-01-lgbtq-indians-marriage](https://github.com/user-attachments/assets/dbfd3c91-178d-4280-afee-8517e9f0cf2f)
+
+![LGBTQIA-rights-in-India-The-Probe](https://github.com/user-attachments/assets/f51f8bd6-bc99-463e-b70d-8f21e7a27fca)
+
+![a4ff4565-def1-42ee-9626-65da6c7936df](https://github.com/user-attachments/assets/026eebc0-0860-4ceb-8f22-6db9b0bd4c8a)
+
 ***
 
 ![giphy](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/11b6f3f5-8ca9-46ca-9416-2155b585f6e2)
