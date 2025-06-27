@@ -4,11 +4,7 @@
 
 ![giphy1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/334fd242-6b6d-463d-bcaa-0da8dd0cc108)
 
-![200](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/c9cfbcb0-362e-40b6-b6f3-878548bd7456)
-
 ![giphy](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/13d9bbe5-15cd-424b-a59a-0d79f093d6f2)
-
-![2001](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5eee1fc6-014a-40a4-83fe-2df5d447d033)
 
 ***
 
