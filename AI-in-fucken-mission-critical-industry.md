@@ -4,6 +4,8 @@
 
 ## [Corruption case within DELL business lines](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Corruption-case-within-DELL-business-lines)
 
+## WTF this kind of [developer](https://en.wikipedia.org/wiki/Video_game_developer) in such [shit](https://en.wikipedia.org/wiki/Video_game_development) !!!???
+
 ![2x1_NSwitch_Minecraft_image1600w](https://github.com/user-attachments/assets/5576fd52-3abe-4d48-aaa5-6432e342ef57)
 
 ![1_3Rv4KFuTU5IJxCvhY_-tsA](https://github.com/user-attachments/assets/ac9d53f7-e5ad-4624-8982-de635feb0602)
