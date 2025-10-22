@@ -1,1 +1,1 @@
-TODO
+# The fucken existence of alienware (gaming laptops)
