@@ -1,3 +1,4 @@
+![ps5-slim-disc-console-featured-hardware-image-block-02-en-15nov23](https://github.com/user-attachments/assets/e29114e4-38ac-4b93-bd30-e0fc4d99b47a)
 
 ![71H-61NX1pL _SL1361_](https://github.com/user-attachments/assets/8c309a41-1ed1-42f5-b571-83cd57e814f8)
 
