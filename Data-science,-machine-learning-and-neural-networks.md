@@ -30,3 +30,12 @@
 
 ![900140-applications-of-data-science-powerpoint](https://github.com/user-attachments/assets/ef121e6c-fcd0-4cc0-b49a-bdba47f27262)
 
+![deepLearn_2_EN](https://github.com/user-attachments/assets/af267f54-90be-45ae-93f0-baf4f09f3422)
+
+![neural_networks-001](https://github.com/user-attachments/assets/302bc0f9-5e2b-42fb-b846-89b8c2134aec)
+
+![NeuralNetwok_560_rev](https://github.com/user-attachments/assets/a4003d15-3d02-4e8e-aa7a-e1800f23de5a)
+
+![NeuralNetworkZoo20042019](https://github.com/user-attachments/assets/5539046a-51f0-4500-bc30-b3f1dcbdb64f)
+
+![pinns](https://github.com/user-attachments/assets/bd915d7c-b945-4efb-8793-e7b056f866b8)
