@@ -1,5 +1,7 @@
 # Open source book of [data science](https://en.wikibooks.org/wiki/Data_Science:_An_Introduction)
 
+# Open source book of [machine learning](https://en.wikipedia.org/wiki/Neural_network_(machine_learning))
+
 ![artificial-intelligence_machine-learning_deep-learning](https://github.com/user-attachments/assets/ae8bd0b3-e8e7-4436-8a2f-0c37545032df)
 
 ![Centralized_federated_learning_protocol](https://github.com/user-attachments/assets/28e76f75-9418-4341-9c8f-ea0827d0a4df)
@@ -26,5 +28,3 @@
 
 ![900140-applications-of-data-science-powerpoint](https://github.com/user-attachments/assets/ef121e6c-fcd0-4cc0-b49a-bdba47f27262)
 
-***
-***
