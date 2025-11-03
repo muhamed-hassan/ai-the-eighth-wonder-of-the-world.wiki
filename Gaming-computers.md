@@ -21,3 +21,27 @@
 ![1024](https://github.com/user-attachments/assets/e850a307-aa8d-4488-9e7e-d35d502a0d4d)
 
 ![best-mining-gpu-graphics-cards-asus-tuf-gaming-nvidia-geforce-rtx-4090-oc-edition](https://github.com/user-attachments/assets/71aab292-5368-44e1-92f2-a099fc4e44b5)
+
+# [PC game](https://en.wikipedia.org/wiki/PC_game)
+
+![civilization_6_2](https://github.com/user-attachments/assets/fd4b82f8-f312-41a8-b129-fd9590070911)
+
+![MV5BYzAxNGRjN2EtOGJkOS00OTUxLWEzZDUtYGc@ _V1_](https://github.com/user-attachments/assets/f24003ae-134f-46d4-bf88-5b2bc8267b3a)
+
+![ss_1498c3534891142c80abd9742eed1ffe3024e530 1920x1080](https://github.com/user-attachments/assets/3fcea9f2-636f-4755-b0f1-216c19b92d55)
+
+![ss_3570f96deeb060ebf0cc49e55dd2f61e56a8f648 1920x1080](https://github.com/user-attachments/assets/f7d28da5-0041-4dee-99c3-c2505825763a)
+
+![ss_131200d5502de268835cc391bdb46ca482655ee2 1920x1080](https://github.com/user-attachments/assets/49f10d15-5511-4970-9b4e-003883a9c15e)
+
+![XQyu9z7hCegz4fM7wUvfz7](https://github.com/user-attachments/assets/a478c63c-8974-4199-8976-95cf5b7f1857)
+
+![Age_of_Empires_3-III_-_DE_-_Italiani](https://github.com/user-attachments/assets/f7c85823-b5c7-492a-b03d-c8b6be0f4119)
+
+![age-of-empires-3-de-dutch](https://github.com/user-attachments/assets/0af579c2-350e-4eb7-97e0-7081eae678e9)
+
+![a-whole-bunch-of-command-and-conquer-games-are-now-backward-compatible](https://github.com/user-attachments/assets/a760019b-a83e-4495-af27-d659a7101214)
+
+![Best-PC-games-2017-Divinity-Original-Sin-2](https://github.com/user-attachments/assets/d5395421-84fa-4b76-9698-347e040b5b82)
+
+
