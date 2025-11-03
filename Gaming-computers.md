@@ -4,6 +4,10 @@
 
 ![1583457924400](https://github.com/user-attachments/assets/f389789e-3532-4b1e-80dc-6cc08aae1ca5)
 
+![1649815256938](https://github.com/user-attachments/assets/8c69c319-47f5-4a0f-ae3d-a8bf1e4aa623)
+
+![KKL-59-Inch-Gaming-Desk-USB-Charging-Ports-LED-Light-Reversible-Computer-Desk-Storage](https://github.com/user-attachments/assets/e3784441-0284-415f-9c70-ccc77aae5b3a)
+
 ![1644549597584](https://github.com/user-attachments/assets/14c3f43b-720e-45b6-81f2-904d8aa08380)
 
 # [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit)
