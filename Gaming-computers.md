@@ -1,3 +1,5 @@
+![1745497235823](https://github.com/user-attachments/assets/ccbe00f9-5a77-4de7-a09b-abb7f32e5bff)
+
 # [Gaming computers](https://en.wikipedia.org/wiki/Gaming_computer)
 
 ![1583457924400](https://github.com/user-attachments/assets/f389789e-3532-4b1e-80dc-6cc08aae1ca5)
