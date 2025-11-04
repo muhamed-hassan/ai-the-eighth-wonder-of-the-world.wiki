@@ -31,3 +31,13 @@
 ![vcs-vegas-pro-color-grading-autoplay-thumbnail](https://github.com/user-attachments/assets/52ccf02c-7d6f-4474-a606-744bb7ee1f13)
 
 ![image](https://github.com/user-attachments/assets/9101ea2c-c121-428a-9e91-3387871ffc64)
+
+![3d45be4-3353-2314-c0db-e5dc638823_Which_Ableton_Live_version_is_the_best](https://github.com/user-attachments/assets/601b5b21-424b-4f5e-accf-fff373db0d34)
+
+![91fsiSGgEWL _AC_SL1500_](https://github.com/user-attachments/assets/cb692974-e6d6-4f5d-afa8-a7213b231489)
+
+![91YOiRfg-lL](https://github.com/user-attachments/assets/7a3827af-c7b5-42f4-9043-9c3367634743)
+
+![247228-extra-large](https://github.com/user-attachments/assets/80805085-ef03-4c40-9875-5518aaadb1fa)
+
+
