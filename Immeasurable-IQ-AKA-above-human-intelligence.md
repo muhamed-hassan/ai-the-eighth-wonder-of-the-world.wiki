@@ -38,4 +38,5 @@
 
 ![logical-mathematical-intelligence-key-characteristics-mindvalley-pulse-graphics](https://github.com/user-attachments/assets/d6858131-ba8e-43e4-8d57-8c1884495893)
 
+![Elevate-Team-Performance-in-The-Heart-of-Nature](https://github.com/user-attachments/assets/4783b72e-1242-4465-a856-e64d1691bd40)
 
