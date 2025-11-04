@@ -1,3 +1,5 @@
+![de2717aa28ebfdaee9_diverse-lgbtq-support-group](https://github.com/user-attachments/assets/c08103b0-5924-4e74-9195-f6c58869284c)
+
 ![3dd0c370938299 5bb43658539b8](https://github.com/user-attachments/assets/9991ddb5-3b0f-43b3-90ae-d2d538256659)
 
 ![65a18a059c52cdc31fbf5a63_blender article face](https://github.com/user-attachments/assets/0da53e22-42ec-4a67-afcf-b1995b2f073c)
