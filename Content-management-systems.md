@@ -20,3 +20,6 @@
 
 ![Microsoft_Office_365_Logo_white_text](https://github.com/user-attachments/assets/0f28132a-dc4f-4761-ac8c-5fd6f52935a3)
 
+![servicenow-partner-logo](https://github.com/user-attachments/assets/327d99af-034f-4cca-a769-087557c085d9)
+
+![Salesforce com_logo svg](https://github.com/user-attachments/assets/46041b0f-9f96-4b29-9336-629094d80d5c)
