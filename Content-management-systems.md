@@ -23,3 +23,10 @@
 ![servicenow-partner-logo](https://github.com/user-attachments/assets/327d99af-034f-4cca-a769-087557c085d9)
 
 ![Salesforce com_logo svg](https://github.com/user-attachments/assets/46041b0f-9f96-4b29-9336-629094d80d5c)
+
+![Microsoft-Dynamics-1](https://github.com/user-attachments/assets/d2bc2a77-cf81-4160-bdf1-11aca82c32dd)
+
+![1702882122188](https://github.com/user-attachments/assets/e4182725-eb98-4f6b-b96c-818fe9adb115)
+
+![be-your-odoo-erp-consultant-and-developer](https://github.com/user-attachments/assets/b324f257-ccec-4b13-a027-f7880909c88d)
+
