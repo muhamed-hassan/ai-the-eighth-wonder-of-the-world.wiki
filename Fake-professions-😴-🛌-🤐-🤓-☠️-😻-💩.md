@@ -1,0 +1,68 @@
+# Its a Cover to employ thieves that are known by fake employees to steal the money of a country.
+
+### Vague job titles that does not describe the real specialization as:
+
+Data scientist
+
+Software expert
+
+Software consultant 
+
+Software architect 
+
+Team leader
+
+Scrum master
+
+Agile coach
+
+Software engineer 
+
+Software developer 
+
+Database developer 
+
+DevOps engineer 
+
+System administrator 
+
+Web developer 
+
+Opensource developer (php, ruby, python, ...)
+
+Research and development engineer 
+
+Machine learning engineer 
+
+AI engineer 
+
+Full stack developer 
+
+Full stack engineer 
+
+QA engineer 
+
+Developer 
+
+Engineer 
+
+Programmer
+
+Big data engineer 
+
+Big data developer 
+
+Embedded systems developer
+
+Embedded systems engineer 
+
+IOT developer
+
+IOT engineer
+ 
+Cloud engineer (aws, azure, gcp, ...)
+
+Business intelligence engineer 
+
+Business intelligence developer 
+
