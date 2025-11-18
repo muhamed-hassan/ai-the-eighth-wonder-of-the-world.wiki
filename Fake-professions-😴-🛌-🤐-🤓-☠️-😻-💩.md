@@ -28,7 +28,11 @@ System administrator
 
 Web developer 
 
-Opensource developer (php, ruby, python, ...)
+Opensource developer (php, ruby, python, go, swift, rust, ...)
+
+IOS mobile developer
+
+IOS mobile engineer
 
 Research and development engineer 
 
@@ -67,3 +71,13 @@ Business intelligence engineer
 Business intelligence developer 
 
 Site reliability engineer
+
+Product owner
+
+Delivery manager
+
+Product manager
+
+Cybersecurity engineer
+
+Security engineer 
