@@ -42,4 +42,7 @@
 
 ![247228-extra-large](https://github.com/user-attachments/assets/80805085-ef03-4c40-9875-5518aaadb1fa)
 
+![Adobe-Photoshop-Review](https://github.com/user-attachments/assets/5118eca8-0863-41f6-8db9-79821b9902a4)
+
+![after-effects-einstieg-und-nutzung-von-expressions](https://github.com/user-attachments/assets/6181e1a0-c8d1-42df-9e70-ccb4ea85f6a2)
 
