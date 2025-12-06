@@ -89,3 +89,7 @@ Game developer
 Game engineer
 
 Technical writer
+
+Technical support
+ 
+Support engineer 
