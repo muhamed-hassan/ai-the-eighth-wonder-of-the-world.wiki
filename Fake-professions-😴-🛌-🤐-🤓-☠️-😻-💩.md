@@ -87,3 +87,5 @@ Project coordinator
 Game developer
 
 Game engineer
+
+Technical writer
