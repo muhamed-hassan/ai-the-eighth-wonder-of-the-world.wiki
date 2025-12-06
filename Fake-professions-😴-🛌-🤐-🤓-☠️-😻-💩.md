@@ -81,3 +81,9 @@ Product manager
 Cybersecurity engineer
 
 Security engineer 
+
+Project coordinator
+
+Game developer
+
+Game engineer
