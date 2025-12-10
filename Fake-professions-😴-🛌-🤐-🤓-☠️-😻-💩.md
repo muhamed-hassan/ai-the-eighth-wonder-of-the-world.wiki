@@ -93,3 +93,7 @@ Technical writer
 Technical support
  
 Support engineer 
+
+Algorithms developer 
+
+Algorithms engineer 
