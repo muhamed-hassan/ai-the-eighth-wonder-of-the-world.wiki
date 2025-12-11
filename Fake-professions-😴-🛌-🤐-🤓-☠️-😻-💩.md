@@ -52,6 +52,8 @@ Engineer
 
 Programmer
 
+Coder
+
 Big data engineer 
 
 Big data developer 
