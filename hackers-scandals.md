@@ -30,13 +30,6 @@ After bankruptcy if they had money, they might move to [AMAZING-AI](https://gith
 ![Expert Grey hat hacker in All Fields of Hacking and Programming-roadmap](https://github.com/user-attachments/assets/32356b1e-d722-40bc-a074-05356bb3ac98)
 
 ***
-
-# The origin of those [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) is [jiggling 🤡 🙀 with devils 😈](https://www.youtube.com/watch?v=63zSjR_nhNI) besides living in a fantasy world.
-
-Allah (The god) always protects us as long as we believe in him and do good deeds. once we become [disbelievers savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents), then our privacy will be violated badly via his ARMY before the security authorities universally. 
-
-What is the benefit of destruction-shit 💩 which is done via those fagots AKA hackers, kids 😇.
-
 ***
 
 ### [Speed typing has no existence in real life. It belongs to countryside savage people who have no brain to think before taking any action at all.](https://youtu.be/QAb3ATOpBpE)
@@ -122,10 +115,6 @@ What is the benefit of destruction-shit 💩 which is done via those fagots AKA 
 ![230155903-41f958ad-282c-44b7-9828-56ca56937613](https://user-images.githubusercontent.com/17825804/230618911-febf33eb-8029-4c64-8639-252fda4c7796.png)
 
 ![230155906-25599258-ba24-4b8d-9313-df0226f30724](https://user-images.githubusercontent.com/17825804/230618914-38767c35-43c8-489c-b0b3-e8093afdee73.png)
-
-![PO3FgWPqEojoZV4kbtGvNXfO](https://user-images.githubusercontent.com/17825804/230721121-701198ae-af74-4ea3-8f07-19ac3c9535c8.png)
-
-![40951528-Female_Bank_Robbers_Intro](https://user-images.githubusercontent.com/17825804/230721124-059bf830-c3c9-4be5-ae39-26ccdc820d69.jpg)
 
 ![heist_shutterstock_764392606](https://user-images.githubusercontent.com/17825804/230721125-e9e1cb70-36a6-48c0-b2e5-76012c44f4a3.png)
 
