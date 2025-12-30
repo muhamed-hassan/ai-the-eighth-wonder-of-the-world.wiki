@@ -1,0 +1,5 @@
+Please note that producing [harmful software ☠](https://en.wikipedia.org/wiki/Comparison_of_antivirus_software) is an illegal act that is punished immediately via security_authorities.
+
+Cybersecurity firms produces the [virus ☠](https://en.wikipedia.org/wiki/Computer_virus) (malware, spyware, trojans, .... etc) and it's [antivirurs ☠](https://en.wikipedia.org/wiki/Antivirus_software).
+
+[`Hackers 🎠`](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/hackers-scandals) have no existence in real world. It's just a myth as dragons 🐲 🤣. Consider it as movies regrading crazy 🤡 people who have no ability 📚 📝 to [**prove**](https://en.wikipedia.org/wiki/Mathematical_proof) the [security 🛡](https://en.wikipedia.org/wiki/Security) in real life scenarios. They're living in a fantasy world 🤣 where they can't close the bathroom door 🚪 while they're doing their shit 💩.
