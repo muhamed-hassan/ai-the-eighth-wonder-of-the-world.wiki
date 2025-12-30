@@ -8,6 +8,8 @@ Cybersecurity firms produces the [virus ☠](https://en.wikipedia.org/wiki/Compu
 
 ![Types-of-Malware-EN_f79bafb8-1995-47b9-a682-517e35b171cd](https://github.com/user-attachments/assets/f43c6809-4ab0-4482-9935-40a951cb9f45)
 
+![how-does-software-firewall-works_](https://github.com/user-attachments/assets/1d74b0f9-4f9d-4d2a-82ed-f3c03e54b637)
+
 ![0x55-webp](https://github.com/user-attachments/assets/e1a18f77-6044-427b-9fc9-63da703e193b)
 
 ![07M2spm5aJtefwLWqBX2SKJ-3](https://github.com/user-attachments/assets/ca581c0b-1f39-4727-88ac-c71d301af051)
