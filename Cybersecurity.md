@@ -13,3 +13,11 @@ Cybersecurity firms produces the [virus ☠](https://en.wikipedia.org/wiki/Compu
 ![0x55-webp](https://github.com/user-attachments/assets/e1a18f77-6044-427b-9fc9-63da703e193b)
 
 ![07M2spm5aJtefwLWqBX2SKJ-3](https://github.com/user-attachments/assets/ca581c0b-1f39-4727-88ac-c71d301af051)
+
+![cropped-Kaspersky-Internet-Security](https://github.com/user-attachments/assets/80204989-564e-4a98-8802-43bc9adee2a1)
+
+![ff09b691-2c77-4b22-814e-058a4d77696d_size1920_cropCenter](https://github.com/user-attachments/assets/7181fbb2-c9cd-4410-8f53-e7e691e7d681)
+
+![Norton-360-Antivirus-Plus-scaled](https://github.com/user-attachments/assets/824b311c-30ce-4aa4-92f8-360244eb924c)
+
+
