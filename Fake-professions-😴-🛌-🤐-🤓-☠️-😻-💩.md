@@ -99,3 +99,9 @@ Support engineer
 Algorithms developer 
 
 Algorithms engineer 
+
+Gamer
+
+Business analyst 
+
+System analyst 
