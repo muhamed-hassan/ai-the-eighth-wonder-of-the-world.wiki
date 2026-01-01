@@ -22,6 +22,10 @@ Software developer
 
 Database developer 
 
+Database engineer 
+
+Database administrator
+
 DevOps engineer 
 
 System administrator 
