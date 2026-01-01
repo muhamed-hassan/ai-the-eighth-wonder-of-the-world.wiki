@@ -2,6 +2,8 @@
 
 ### Vague job titles that does not describe the real specialization as:
 
+Data entry
+
 Data scientist
 
 Software expert
