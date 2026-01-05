@@ -15,3 +15,5 @@
 ![368148649-bf2cf899-83f9-4964-ac8b-b32e8bcd233b](https://github.com/user-attachments/assets/9c49178d-62b1-4c7a-815c-0911f7730820)
 
 ![REWARD-MINERS-WITH-NEW-BITCOINS](https://github.com/user-attachments/assets/652cffee-09eb-4407-a139-100545868f61)
+
+![GettyImages-929584582-9d7790de3ee44f658a9580cc598c641f](https://github.com/user-attachments/assets/db197ee7-8d3f-4a80-8933-c232d5cc1ffe)
