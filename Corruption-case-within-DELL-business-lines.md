@@ -11,3 +11,7 @@
 ![escape-from-duckov-key-art](https://github.com/user-attachments/assets/3c503cc2-a2c4-4793-bcf9-be5f5bd992bd)
 
 ![H8sQFB1J0OD5KrdjgFO2KWYkX4nYPfnC](https://github.com/user-attachments/assets/96f1d3ac-fc4c-443f-aa0a-6625bda4f766)
+
+***
+
+![harley-quinn-obsession-bq-1920x1080](https://github.com/user-attachments/assets/26cd165c-d922-4e88-bb30-d0b4963a9b7a)
