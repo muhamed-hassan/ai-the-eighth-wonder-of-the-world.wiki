@@ -19,3 +19,5 @@
 ![F9dKdx3X0AAz935](https://github.com/user-attachments/assets/d4e17735-bdc2-4de1-841e-65b910b6234c)
 
 ![fooling-ai-detectors-human-generated-content-1200x675](https://github.com/user-attachments/assets/225d1509-30ca-44a1-ab59-92eb4000f503)
+
+![thumb-1920-724132](https://github.com/user-attachments/assets/5202244b-2ff5-4ca5-b8a0-dce2b9b88e77)
