@@ -17,3 +17,8 @@
 ![REWARD-MINERS-WITH-NEW-BITCOINS](https://github.com/user-attachments/assets/652cffee-09eb-4407-a139-100545868f61)
 
 ![GettyImages-929584582-9d7790de3ee44f658a9580cc598c641f](https://github.com/user-attachments/assets/db197ee7-8d3f-4a80-8933-c232d5cc1ffe)
+
+***
+
+![wallpapersden com_harley-quinn_2560x1440](https://github.com/user-attachments/assets/f5130294-7769-461a-bf45-91b61ea397ba)
+
