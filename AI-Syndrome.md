@@ -45,3 +45,7 @@
 ![51380c5857050069e9191beff9233ad3](https://github.com/user-attachments/assets/a83f51cd-e4d6-4935-9c70-f5bbfcfdba17)
 
 ![XEffectively-Managing-Workplace-Gossip](https://github.com/user-attachments/assets/1177bd69-1cb6-4522-aac1-83dee24f4849)
+
+![harley-quinn-poison-ivy-dc-comics-duo-desktop-wallpaper-preview](https://github.com/user-attachments/assets/084da18e-195d-4144-b61b-3ef8c9a26fde)
+
+![joker-harley-quinn-love-clown-desktop-wallpaper-preview](https://github.com/user-attachments/assets/3c38d025-dbb8-4ac8-b274-26a920000dfd)
