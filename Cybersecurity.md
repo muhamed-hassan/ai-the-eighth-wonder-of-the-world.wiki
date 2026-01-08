@@ -1,3 +1,7 @@
+![wallpapersden com_harley-quinn-illustration_3820x2149](https://github.com/user-attachments/assets/742fd278-b1e5-4d7e-97d0-885e231e6565)
+
+***
+
 Please note that producing [harmful software ☠](https://en.wikipedia.org/wiki/Comparison_of_antivirus_software) is an illegal act that is punished immediately via security_authorities.
 
 Cybersecurity firms produces the [virus ☠](https://en.wikipedia.org/wiki/Computer_virus) (malware, spyware, trojans, .... etc) and it's [antivirurs ☠](https://en.wikipedia.org/wiki/Antivirus_software).
