@@ -6,6 +6,16 @@
 
 ![dating-app-ideas-for-startups](https://github.com/user-attachments/assets/55dfa2e3-a96d-4657-8dab-ab0a2de91c7e)
 
+![image2_140factlookstweetsmatch](https://github.com/user-attachments/assets/7ff87ab2-b125-4bca-9332-3b5f4163dfda)
+
+![The-Future-of-Dating-Apps-1](https://github.com/user-attachments/assets/6f4c04ac-f468-4233-b945-fc6de503941a)
+
+![bumble](https://github.com/user-attachments/assets/0f1ed7dc-015f-44b2-b59f-0653a2645aba)
+
+![Explore v2 Press Gradient](https://github.com/user-attachments/assets/28a1b8d3-2e80-4757-ba5f-6c3636856881)
+
+![hinge_screenshots_all](https://github.com/user-attachments/assets/d37eaf53-3f39-410c-b579-87bb3a32c107)
+
 ![popular-feature-for-online-dating-apps](https://github.com/user-attachments/assets/2b6d42a0-182b-4b28-99ae-f3daf1dd5be3)
 
 ![Screenshot 2026-02-05 064412](https://github.com/user-attachments/assets/9d758679-f65e-4451-ace5-e369b884d49c)
