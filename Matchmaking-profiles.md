@@ -36,3 +36,7 @@
 
 ![Match-Showcase](https://github.com/user-attachments/assets/899fe38d-7ac6-4900-be5a-5a5d3471eb9c)
 
+![Carrie Kurt---Tinder-online-dating-success-story](https://github.com/user-attachments/assets/2ba733c8-8a2c-4d3d-ab21-c031982a1bb4)
+
+![Lilah Cody---OkCupid-online-dating-success-story](https://github.com/user-attachments/assets/bf5887b6-83ae-42d3-addd-1ed3b52afc22)
+
