@@ -2,21 +2,11 @@
 
 ![women_tall_female_dominated_planet_amazons_biceps__by_pacificstrengthy_di4fosi-pre](https://github.com/user-attachments/assets/8c1f96da-8f0b-4131-924d-8f3bc9a83b22)
 
-![dhdjrvp-a4a1371e-4f30-4db7-bd32-75ed9c5ef4cc](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/d8444bcd-cea5-4d13-b299-21eeae6245f8)
-
-![a_piece_where_music_s_essence__the_vibrancy_by_maxleron_dhctell-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/f779a350-ed86-49a0-9132-d2287d55b5f7)
-
 ![a_joker_thing_by_ajaxtrap_di5qzg1-pre](https://github.com/user-attachments/assets/cb19a897-6d2d-415e-9da5-a25229a81284)
 
 ![divinebeauty__3__by_ashxtrem_dhdctdo-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/39406cab-ee57-4a5f-bfae-522f1c3168a9)
 
-![6_by_yantotukamartco_di6i5et-pre](https://github.com/user-attachments/assets/0dca18bb-e67f-4aa4-bc52-72f3eea1b30a)
-
-![fantasy_desktop_wallpaper_03332_by_grimwalds_ai_fantasy_dhcvpwd-fullview](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/a553ec82-71b2-491b-9f73-e459f3f42926)
-
 ![freedom_to_love_by_cage_mind_dhdn5l0u](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/46f138dc-9a56-43f4-b979-2836b7ce85e8)
-
-![red_guardian_by_tainteddollart_dhdbqwc](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/2a618e21-d13c-44d4-a86f-46694048fd1d)
 
 ***
 ***
