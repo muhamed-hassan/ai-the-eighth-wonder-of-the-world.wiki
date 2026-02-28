@@ -16,6 +16,8 @@
 
 ![bbb](https://github.com/user-attachments/assets/4783b180-618d-45d2-bfb7-7de9110d3607)
 
+![2404ead6edba8b7b5b0691a1820d6b7d_screen](https://github.com/user-attachments/assets/690db723-746c-42ca-b94d-eb6b5964d163)
+
 ![canvas-print-pac-man-maze-i163681](https://github.com/user-attachments/assets/5a4752d1-b903-436e-97d5-5bd4a28eceb6)
 
 ![sudoku-game-set-with-answers-medium-difficulty-vector](https://github.com/user-attachments/assets/20696440-8f30-4cc2-87b5-2ffd5d81dfa7)
