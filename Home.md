@@ -8,11 +8,15 @@
 
 ***
 
-![dhlge3f-a2cc920b-03cc-420b-943b-ebefec437d9c](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/32aae34f-4957-41d4-81c2-f8086919414d)
+![image1-1200x800](https://github.com/user-attachments/assets/f827d9c8-a1cc-4524-8306-2a8dd40814b6)
+
+***
 
 ![AI (Artificial Intelligence)-roadmap](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/cc55de5a-ab5c-4854-b0ee-69ca7ba74bc6)
 
 ![ai-data-scientist_page-0001](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5db276fb-5487-4ba9-9e72-66a220bb9510)
+
+![game-developer-1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/add653ac-2584-40b0-9e5c-7bd645dcac3f)
 
 ![openAI-chat-gpt-1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/5dbd805e-e91e-4107-b613-847389bd8d78)
 
@@ -21,8 +25,6 @@
 ![1200x675_cmsv2_4b3d5a33-60f6-5a9c-b545-18ffed37b354-9006948](https://github.com/user-attachments/assets/b9c50fd8-c40f-40fd-8bdd-d2ba84b62383)
 
 ![ddfa78ca6cb9f26780ab5f9e5a90c726](https://github.com/user-attachments/assets/9066b830-5e01-42e4-be3e-d01503f23abd)
-
-![game-developer-1](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/add653ac-2584-40b0-9e5c-7bd645dcac3f)
 
 ![eae1efa4-157c-4512-9f94-2d4873fe9ce0_best+chatbot+alternatives](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/adc1d517-ae66-4bd1-aa11-217b42bb0721)
 
