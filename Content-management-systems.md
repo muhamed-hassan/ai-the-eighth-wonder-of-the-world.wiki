@@ -4,7 +4,11 @@
 
 * [Bullshit 2](https://www.youtube.com/watch?v=5UwtnRn8e3g)
 
-* [Bullshit 3]()
+* [Bullshit 3](https://www.youtube.com/watch?v=WRPROIheR0E)
+
+* [Bullshit 4](https://www.youtube.com/watch?v=q3s5Zyyqt4k)
+
+* [Bullshit 5](https://www.youtube.com/watch?v=W1pDx1pFqVg)
 
 ***
 
