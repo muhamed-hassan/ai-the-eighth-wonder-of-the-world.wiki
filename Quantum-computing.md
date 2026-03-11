@@ -2,7 +2,9 @@
 
 * [Bullshit 1](https://www.youtube.com/watch?v=QuR969uMICM)
 
-* [Bullshit 2](https://www.youtube.com/watch?v=qQviI1d_hFA)
+* [Bullshit 2](https://www.youtube.com/watch?v=lt4OsgmUTGI)
+
+* [Bullshit 3](https://www.youtube.com/watch?v=qQviI1d_hFA)
 
 ![quantum-computing asp-FINAL-1-68635090f7534414b9173598fe0ad95c](https://github.com/user-attachments/assets/c2cc6825-c9fd-4154-9536-a39e880ca590)
 
