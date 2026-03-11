@@ -1,5 +1,17 @@
 # WTF is [cryptocurrency](https://en.wikipedia.org/wiki/Cryptocurrency) !!!??? ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌
 
+* [Bullshit 1](https://www.youtube.com/watch?v=s4g1XFU8Gto)
+
+* [Bullshit 2](https://www.youtube.com/watch?v=0B3sccDYwuI)
+
+* [Bullshit 3](https://www.youtube.com/watch?v=8RjHAcSMbhQ)
+
+* [Bullshit 4](https://www.youtube.com/watch?v=Js6qesKGzp8)
+
+* [Bullshit 5](https://www.youtube.com/watch?v=4HTtZhhXiAw)
+
+***
+
 ![368148609-5035985a-3363-44c2-8a3e-19b879eafbfb](https://github.com/user-attachments/assets/afb0aef2-cdef-4bd0-a12c-b58a47b3b27e)
 
 ![401147313-636b7250-6a65-413a-a626-d1ed121c927b](https://github.com/user-attachments/assets/f22a9c92-9d91-4962-9220-d41e86b91a7b)
