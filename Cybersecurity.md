@@ -8,6 +8,14 @@ Cybersecurity firms produces the [virus ☠](https://en.wikipedia.org/wiki/Compu
 
 [`Hackers 🎠`](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/hackers-scandals) have no existence in real world. It's just a myth as dragons 🐲 🤣. Consider it as movies regrading crazy 🤡 people who have no ability 📚 📝 to [**prove**](https://en.wikipedia.org/wiki/Mathematical_proof) the [security 🛡](https://en.wikipedia.org/wiki/Security) in real life scenarios. They're living in a fantasy world 🤣 where they can't close the bathroom door 🚪 while they're doing their shit 💩.
 
+* [Bullshit 1](https://www.youtube.com/watch?v=bPVaOlJ6ln0)
+
+* [Bullshit 2](https://www.youtube.com/watch?v=_GzE99AmAQU)
+
+* [Bullshit 3](https://www.youtube.com/watch?v=Fg9hCKH1sYs)
+
+* [Bullshit 4](https://www.youtube.com/watch?v=shQEXpUwaIY)
+
 ***
 
 ![Types-of-Malware-EN_f79bafb8-1995-47b9-a682-517e35b171cd](https://github.com/user-attachments/assets/f43c6809-4ab0-4482-9935-40a951cb9f45)
