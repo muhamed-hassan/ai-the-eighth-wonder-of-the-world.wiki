@@ -2,6 +2,14 @@
 
 ## Smart 💩 fucken homes 🏳️‍🌈 !!!???
 
+* [Bullshit 1](https://www.youtube.com/watch?v=dftKArsWaCs)
+
+* [Bullshit 2](https://www.youtube.com/watch?v=ZjbLscooTI4)
+
+* [Bullshit 3](https://www.youtube.com/watch?v=Xdm8VJ3BYLM)
+
+***
+
 ![eF4Xy_cHQhXzt6HAHrdkKMTE2m](https://github.com/user-attachments/assets/e5949949-d9ca-4a44-8772-7385f56b5837)
 
 ![Fleet-Management-Integrated-with-ELD-and-Cargo-Monitoring](https://github.com/user-attachments/assets/7d746148-b66e-4242-8a7d-b8f6a1e5a6b3)
