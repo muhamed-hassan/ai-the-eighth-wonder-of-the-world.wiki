@@ -1,5 +1,13 @@
 # [WTF is CMS !!!???](https://en.wikipedia.org/wiki/Content_management_system)
 
+* [Bullshit 1](https://www.youtube.com/watch?v=gjDhy9el2Og)
+
+* [Bullshit 2](https://www.youtube.com/watch?v=5UwtnRn8e3g)
+
+* [Bullshit 3]()
+
+***
+
 ![Liferay_logo](https://github.com/user-attachments/assets/94af690f-f9a8-48c5-9828-7267ca9ac05e)
 
 ![Sharepoint](https://github.com/user-attachments/assets/487fde9f-0867-4a86-aa1c-5471bd2433c9)
