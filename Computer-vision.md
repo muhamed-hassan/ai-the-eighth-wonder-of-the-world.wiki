@@ -10,6 +10,12 @@
 
 * [Bullshit 2](https://www.youtube.com/watch?v=Cgxsv1riJhI)
 
+* [Bullshit 3](https://www.youtube.com/watch?v=2hXG8v8p0KM)
+
+* [Bullshit 4](https://www.youtube.com/watch?v=oGvHtpJMO3M)
+
+* [Bullshit 5](https://www.youtube.com/watch?v=wVE8SFMSBJ0)
+
 ***
 
 ![de5l1d8-095092b6-057d-47a1-b097-fe0838df2b36](https://github.com/user-attachments/assets/45c2effe-c441-44dd-bfbb-781faf73d33d)
