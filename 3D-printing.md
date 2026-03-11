@@ -1,5 +1,17 @@
 # Can [3D printing](https://en.wikipedia.org/wiki/3D_printing) benefit us in our real life needs !!!???
 
+* [Bullshit 1](https://www.youtube.com/watch?v=2vFdwz4U1VQ)
+
+* [Bullshit 2](https://www.youtube.com/watch?v=J8qA8GEMu8Y)
+
+* [Bullshit 3](https://www.youtube.com/watch?v=B84CgaPdixc)
+
+* [Bullshit 4](https://www.youtube.com/watch?v=Cd9SKOomwVE)
+
+* [Bullshit 5](https://www.youtube.com/watch?v=BifG8tJsaIo)
+
+***
+
 ![isometric 3d printing horizontal infographics](https://github.com/user-attachments/assets/35e64b1a-d25d-46d6-835a-f12b3d7c83b2)
 
 ![66856b54b2f6ef945aec6a95_Design-and-architecture](https://github.com/user-attachments/assets/00ca2c4d-3b9a-4709-9951-e7b3e9251f9c)
