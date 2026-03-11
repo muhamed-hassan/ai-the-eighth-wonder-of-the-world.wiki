@@ -1,10 +1,12 @@
-# The fucken existence of alienware (gaming laptops)
+# The fucken existence of alienware (gaming computers)
 
 * [Bullshit 1](https://www.youtube.com/watch?v=uz-P7grAg_8)
 
 * [Bullshit 2](https://www.youtube.com/watch?v=gnC-WSWgPQI)
 
 ***
+
+![alienware-area-51-desktop-ces-2025-launch](https://github.com/user-attachments/assets/786cf345-4d46-4e26-b6fd-a8b6865f8d69)
 
 ![51xSG3H3LES _AC_SL1280_](https://github.com/user-attachments/assets/bfa9acc6-1a51-42b5-bc2c-b463f7fd7249)
 
