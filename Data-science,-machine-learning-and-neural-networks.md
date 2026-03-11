@@ -1,8 +1,16 @@
 # Open source book of [data science](https://en.wikibooks.org/wiki/Data_Science:_An_Introduction)
 
+* [Bullshit 1](https://www.youtube.com/watch?v=umI0DpJEqPE)
+
 # Wiki of [machine learning](https://en.wikipedia.org/wiki/Machine_learning)
 
+* [Bullshit 1](https://www.youtube.com/watch?v=z-EtmaFJieY)
+
 # Open source book of [neural networks](https://en.wikibooks.org/wiki/Artificial_Neural_Networks)
+
+* [Bullshit 1](https://www.youtube.com/watch?v=JBlm4wnjNMY)
+
+***
 
 ![artificial-intelligence_machine-learning_deep-learning](https://github.com/user-attachments/assets/ae8bd0b3-e8e7-4436-8a2f-0c37545032df)
 
