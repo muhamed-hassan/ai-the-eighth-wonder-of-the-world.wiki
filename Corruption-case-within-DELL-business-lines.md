@@ -1,5 +1,9 @@
 # The fucken existence of alienware (gaming laptops)
 
+* [Bullshit 1](https://www.youtube.com/watch?v=uz-P7grAg_8)
+
+***
+
 ![51xSG3H3LES _AC_SL1280_](https://github.com/user-attachments/assets/bfa9acc6-1a51-42b5-bc2c-b463f7fd7249)
 
 ![71QIHEwEOHS](https://github.com/user-attachments/assets/23248c29-dec1-4086-8757-fbe114b73b67)
