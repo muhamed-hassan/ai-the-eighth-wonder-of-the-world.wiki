@@ -2,6 +2,8 @@
 
 * [Bullshit 1](https://www.youtube.com/watch?v=uz-P7grAg_8)
 
+* [Bullshit 2](https://www.youtube.com/watch?v=gnC-WSWgPQI)
+
 ***
 
 ![51xSG3H3LES _AC_SL1280_](https://github.com/user-attachments/assets/bfa9acc6-1a51-42b5-bc2c-b463f7fd7249)
