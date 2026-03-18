@@ -4,6 +4,8 @@
 
 ## Ask yourself, Do recruiters have a brain OR even have a `fake` bachelor-degree / vocational-education-degree to contribute in this interface of money-laundering that belongs to [thieves](https://github.com/muhamed-hassan/safe_planet/wiki) as mentioned before ?!!! 
 
+### Team fit (culture fit) is a modern way of pimpology. 
+
 ![655c4dfaf90ba63887d79a84_ATS-Flywheel_2_V2-1440x1440](https://github.com/user-attachments/assets/eb041d2e-52c0-4d42-8a59-cd9b609d6b40)
 
 ![applicant-tracker_US](https://github.com/user-attachments/assets/46661602-74d7-427e-a1f5-e756eb8f9d67)
@@ -17,6 +19,8 @@
 ![New-Blog-Post-Title-Instagram-Post](https://github.com/user-attachments/assets/dc8512d0-d0f0-4c50-bc75-ac5785a28dd1)
 
 ![WE6-6MZAi_GepEYV9EAcnvsny8euCquUhBV2xce55niDRdF37bG8mFbNy_-qfo3CD_Iw2nCHDsi_VGyUpg9ni-YGKX0Psh3y5ZyvX74iyaWUwEHbiaFX-V44BtsAtQav0cug-PhM](https://github.com/user-attachments/assets/4735d5bc-41da-41b0-bb3a-f02e4d91101f)
+
+![team-fit](https://github.com/user-attachments/assets/cad40db3-0141-41dd-8dc3-eabaf349bbc2)
 
 ![hedstrom-neptune-double-swing-and-glider-p1903-26638_image](https://github.com/user-attachments/assets/ecca38fd-a199-4466-b6c5-fc98637ca608)
 
