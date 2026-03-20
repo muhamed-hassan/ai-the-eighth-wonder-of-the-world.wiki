@@ -1,3 +1,5 @@
+![playboy-exclusive-i222337](https://github.com/user-attachments/assets/8458632d-b4a6-4696-a8f3-a4958dacec9e)
+
 # [The fucken mission critical industry:](https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games) 
 
 ## Do we fucken need something like [PS](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/PS) or even [XBox](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Xbox) to satisfy our basic life needs !!!???
@@ -45,6 +47,4 @@ How the fuck you can use AI to generate real fucken porn while you actually fetc
 
 ![1_xaJu8fv0FWd-LBZG_kfI3A](https://github.com/user-attachments/assets/966ea22b-6aea-48e0-a132-5cf509017d7e)
 
-![7f72412b-0427-4047-868b-0de71dc2b9c5](https://github.com/user-attachments/assets/ecafb34c-925f-4232-9dee-f6dbe799b53f)
-
-![81ndvaMZlvL _AC_SL1050_](https://github.com/user-attachments/assets/50a3a8cd-c3ae-481a-83fb-89711c2c1d32)
+![U3UEGSZTYRCDRGZZEJFHRM2CCU](https://github.com/user-attachments/assets/fdf045ab-f8bc-4f09-b122-d037645539eb)
