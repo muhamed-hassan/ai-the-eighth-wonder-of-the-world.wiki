@@ -1,3 +1,5 @@
+![s-l1200](https://github.com/user-attachments/assets/e0eb5677-f004-4d78-b943-dc095db32d7f)
+
 # [WTF is CMS !!!???](https://en.wikipedia.org/wiki/Content_management_system)
 
 * [Bullshit 1](https://www.youtube.com/watch?v=gjDhy9el2Og)
