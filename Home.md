@@ -1,3 +1,5 @@
+![7A1248BD-296F-45C1-B640-6B3785C4F9B9](https://github.com/user-attachments/assets/2ccd8c0a-e4e5-474e-a22c-f039832be303)
+
 ![giphyw](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/4f56485c-ec23-4f51-ae72-1df3869631f8)
 
 ![giphy2](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/755e8778-3805-49e2-ab90-28fc8ca0a3d6)
@@ -95,4 +97,8 @@
 ![cover](https://github.com/user-attachments/assets/d935d63d-06a8-4e92-8060-d273415aac3f)
 
 ![DEOHhBHVoAEhtLa](https://github.com/user-attachments/assets/347caf15-6c3d-4cd9-b79f-e13a2fb5bd0d)
+
+***
+
+![1536x864_cmsv2_02af3ae4-6841-517d-af68-b1acc6d024b1-9516183](https://github.com/user-attachments/assets/87337554-2eec-4f0a-afa5-16ab8cb52ca1)
 
