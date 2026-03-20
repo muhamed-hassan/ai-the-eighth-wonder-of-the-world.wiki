@@ -2,6 +2,8 @@
 
 ### Vague job titles that does not describe the real specialization as:
 
+Researcher (WTF do those sluts search for !!!??) 
+
 Data entry
 
 Data scientist
