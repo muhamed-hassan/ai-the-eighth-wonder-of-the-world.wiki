@@ -1,3 +1,5 @@
+![S75BRHUIPMYZQDAIWIQO5IVTQI](https://github.com/user-attachments/assets/b2b50d57-5c92-4409-acc3-2b703605b11b)
+
 # [How the entire bullshit get created](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki):
 
 ![giphy-9](https://github.com/user-attachments/assets/15b0c368-7437-4fcc-8fc5-3d3188cf7744)
