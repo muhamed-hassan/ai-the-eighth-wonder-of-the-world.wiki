@@ -4,6 +4,8 @@
 
 Researcher (WTF do those sluts search for !!!??) 
 
+Thug
+
 Data entry
 
 Data scientist
@@ -109,6 +111,10 @@ Algorithms developer
 Algorithms engineer 
 
 Gamer
+
+Scientist
+
+Mercenary
 
 Business analyst 
 
