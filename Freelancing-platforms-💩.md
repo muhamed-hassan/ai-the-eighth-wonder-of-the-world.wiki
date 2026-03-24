@@ -13,3 +13,5 @@
 ![Toptal_Logo](https://github.com/user-attachments/assets/b330d36f-40ad-40ff-a554-e6b075de2346)
 
 ![Upwork_Logo svg](https://github.com/user-attachments/assets/f8ea5526-3adf-40a4-91be-dd0266e89529)
+
+![41567266_009_3928](https://github.com/user-attachments/assets/bb8fe85f-a7da-49d0-8108-6f940cbb95fb)
