@@ -40,3 +40,4 @@
 
 ![Elevate-Team-Performance-in-The-Heart-of-Nature](https://github.com/user-attachments/assets/4783b72e-1242-4465-a856-e64d1691bd40)
 
+![81487565_009_6839](https://github.com/user-attachments/assets/ba968351-b872-4e64-8987-39e8387db4dd)
