@@ -123,3 +123,8 @@ Mercenary
 Business analyst 
 
 System analyst 
+
+***
+
+![64475096_011_cb27](https://github.com/user-attachments/assets/6a5f4fdb-6993-4b76-ace2-338a8dacb7d4)
+
