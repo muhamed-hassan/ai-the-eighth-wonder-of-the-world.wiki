@@ -76,3 +76,6 @@
 ![giphy-4](https://github.com/user-attachments/assets/435f9e9a-6691-49c9-b5ad-ee9dcae478b6)
 
 ![toy-story-3-2010-poster](https://github.com/user-attachments/assets/acb3ccb5-3469-4332-8e16-32f2b77fdb0a)
+
+![38768518_013_60a1](https://github.com/user-attachments/assets/0dd08c6d-19b2-49eb-8750-3c777e9a8268)
+
