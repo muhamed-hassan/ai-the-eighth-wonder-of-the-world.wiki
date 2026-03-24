@@ -47,3 +47,6 @@
 ![NeuralNetworkZoo20042019](https://github.com/user-attachments/assets/5539046a-51f0-4500-bc30-b3f1dcbdb64f)
 
 ![pinns](https://github.com/user-attachments/assets/bd915d7c-b945-4efb-8793-e7b056f866b8)
+
+![53227289_133_e7fa](https://github.com/user-attachments/assets/78c39721-0843-4ce1-ac52-236301a4f508)
+
