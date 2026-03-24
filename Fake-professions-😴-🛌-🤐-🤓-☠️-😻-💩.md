@@ -24,6 +24,8 @@ Agile coach
 
 Software engineer 
 
+Idle (fake) employee 
+
 Software developer 
 
 Database developer 
@@ -45,6 +47,8 @@ IOS mobile developer
 IOS mobile engineer
 
 Research and development engineer 
+
+Lesbian / Gay
 
 Machine learning engineer 
 
