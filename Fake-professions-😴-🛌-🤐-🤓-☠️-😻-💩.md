@@ -36,6 +36,10 @@ Database administrator
 
 DevOps engineer 
 
+Inventor
+
+Consultant 
+
 System administrator 
 
 Web developer 
