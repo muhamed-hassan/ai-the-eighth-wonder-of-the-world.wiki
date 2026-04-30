@@ -44,6 +44,16 @@
 
 ![be-your-odoo-erp-consultant-and-developer](https://github.com/user-attachments/assets/b324f257-ccec-4b13-a027-f7880909c88d)
 
+![Squarespace-Logo](https://github.com/user-attachments/assets/487215f5-9125-4717-98b6-4e09e99e7876)
+
+![Wix-Logo-2013](https://github.com/user-attachments/assets/c369de0c-65a9-4a86-8eba-45bde52101d8)
+
+![69aaf08a1477d2f64c153bd6_webflow-1721717298410-2x](https://github.com/user-attachments/assets/89b7817b-d5a4-4f03-8ed0-b3273097e7dc)
+
+![Hostinger-AI-Website-Builder](https://github.com/user-attachments/assets/e76981b6-60d6-46be-b896-f5e03959a12c)
+
+![shopify-logo](https://github.com/user-attachments/assets/5a2eb80f-353f-4571-83d6-70aa03f71bbb)
+
 ***
 
 ![high-heels-stockings-12](https://github.com/user-attachments/assets/acee86d9-b719-4dca-a2c9-3f59010815b9)
