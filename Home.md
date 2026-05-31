@@ -97,8 +97,3 @@
 ![cover](https://github.com/user-attachments/assets/d935d63d-06a8-4e92-8060-d273415aac3f)
 
 ![DEOHhBHVoAEhtLa](https://github.com/user-attachments/assets/347caf15-6c3d-4cd9-b79f-e13a2fb5bd0d)
-
-***
-
-![1536x864_cmsv2_02af3ae4-6841-517d-af68-b1acc6d024b1-9516183](https://github.com/user-attachments/assets/87337554-2eec-4f0a-afa5-16ab8cb52ca1)
-
