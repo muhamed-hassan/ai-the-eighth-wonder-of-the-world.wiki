@@ -34,6 +34,14 @@
 
 ![Chatterbot-Build-a-Chatbot-With-Python_Watermarked](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/e577e45e-6e28-4480-95fa-82de260542ea)
 
+![Claude-Skills-Tutorial](https://github.com/user-attachments/assets/9bf4e742-6d99-494d-a703-daf6bcc46dc6)
+
+![Cowork-Web-Mobile-Press-No-Logo](https://github.com/user-attachments/assets/84faea35-e0d5-4521-b616-b2e5696e7ca0)
+
+![SNMC6CD5W6K0lYwW9YfP0A](https://github.com/user-attachments/assets/9870075f-638b-4ffd-883a-19606f6f303d)
+
+![2SDL9AfTXNC6yKnAZzKrgD](https://github.com/user-attachments/assets/c5aaa814-d3ac-4d4b-bba5-f474e24023f7)
+
 ![Risk-management-strategies-and-processes-min](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/446da3bd-e38c-4824-b994-43eda167076b)
 
 ![0_ef8JZExpo_4Ducpt](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/assets/17825804/34c92743-b401-45d8-a6b1-817c0629fbd3)
