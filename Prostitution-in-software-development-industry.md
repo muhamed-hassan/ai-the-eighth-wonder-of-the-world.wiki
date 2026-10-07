@@ -131,6 +131,12 @@ Wrong way ❌ of [globalization](https://www.youtube.com/@thoughtworks/featured)
 
 ![1943699009_o](https://user-images.githubusercontent.com/17825804/232772432-ef363ca1-7635-4747-8507-5cff38b45697.png)
 
+![Stack_Overflow-Logo wine](https://github.com/user-attachments/assets/d6c8ce02-b1af-48ac-b59d-1c841305e646)
+
+![dzone](https://github.com/user-attachments/assets/30d8af2c-b3e2-4b20-939c-ca0855574778)
+
+![Medium-Logo](https://github.com/user-attachments/assets/2558ddd9-63c8-4ae6-9c82-a81e6e84ef2f)
+
 ![022_devil_representation](https://user-images.githubusercontent.com/17825804/233386902-fda39c6d-d6ff-4cc5-b3ca-cb0fa1e6a104.jpg)
 
 ![sexualharassment](https://user-images.githubusercontent.com/17825804/230155817-ca72a63e-1f05-4fda-a0d4-aab3978f6e86.jpg)
