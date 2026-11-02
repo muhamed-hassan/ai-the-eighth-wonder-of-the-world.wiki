@@ -46,5 +46,3 @@ How the fuck you can use AI to generate real fucken porn while you actually fetc
 ![66a00db84ad6dd9923c978e0](https://github.com/user-attachments/assets/d065c624-a886-4757-872a-fc98612ba247)
 
 ![1_xaJu8fv0FWd-LBZG_kfI3A](https://github.com/user-attachments/assets/966ea22b-6aea-48e0-a132-5cf509017d7e)
-
-![U3UEGSZTYRCDRGZZEJFHRM2CCU](https://github.com/user-attachments/assets/fdf045ab-f8bc-4f09-b122-d037645539eb)
