@@ -1,5 +1,9 @@
 ![young-b-r-ambedkar-knowledge-is-power](https://github.com/user-attachments/assets/5500d62e-ddc7-4947-bc0e-54ce91d8afb9)
 
+![LGBTQIA-rights-in-India-The-Probe](https://github.com/user-attachments/assets/f51f8bd6-bc99-463e-b70d-8f21e7a27fca)
+
+![a4ff4565-def1-42ee-9626-65da6c7936df](https://github.com/user-attachments/assets/026eebc0-0860-4ceb-8f22-6db9b0bd4c8a)
+
 ***
 ***
 
