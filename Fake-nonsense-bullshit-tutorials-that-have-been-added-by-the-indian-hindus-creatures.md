@@ -40,4 +40,6 @@
 ***
 ***
 
+![mahatma-gandhi](https://github.com/user-attachments/assets/e8c68896-a8da-4958-8b43-23217cd1f531)
+
 ![U3UEGSZTYRCDRGZZEJFHRM2CCU](https://github.com/user-attachments/assets/fdf045ab-f8bc-4f09-b122-d037645539eb)
