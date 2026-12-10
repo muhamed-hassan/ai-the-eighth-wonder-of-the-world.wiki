@@ -44,6 +44,8 @@
 
 ![Superconducting-Quantum-Computer](https://github.com/user-attachments/assets/beacb3ed-55b4-45a9-a4ac-9444c6715a7f)
 
+![0x0-webp](https://github.com/user-attachments/assets/51b59bed-0d1b-4135-ae5b-549c4b15fb14)
+
 ![quantum-computing-a](https://github.com/user-attachments/assets/7afc0b44-4d59-4f5d-9ea5-72ec0dc2f019)
 
 ![infographic-comparing-six](https://github.com/user-attachments/assets/72736f83-80f0-441c-b505-2df1c758def9)
