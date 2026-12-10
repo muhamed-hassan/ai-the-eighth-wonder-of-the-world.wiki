@@ -1,3 +1,7 @@
+![Thumb-Hailey-Bieber-Victorias-Secret](https://github.com/user-attachments/assets/b116328d-0abd-41e2-af74-87a51aeba489)
+
+***
+
 # Can [quantum computing](https://en.wikipedia.org/wiki/Quantum_computing) benefit us in our real life needs !!!???
 
 * [Bullshit 1](https://www.youtube.com/watch?v=QuR969uMICM)
