@@ -62,3 +62,12 @@
 
 ![home-career-after-work](https://github.com/user-attachments/assets/7c2ef8c1-441e-432c-9593-4355a34ccbe7)
 
+![colleagues-collaborating](https://github.com/user-attachments/assets/66b3686a-3b49-421a-95bc-95d24f62e389)
+
+![Defending-LGBTQ](https://github.com/user-attachments/assets/0a2eb6d3-7138-40bb-996f-af8844ee87cd)
+
+![images](https://github.com/user-attachments/assets/17c52fad-e5f2-444a-a83a-141661d88696)
+
+![LGBTQ-friendly-workplace](https://github.com/user-attachments/assets/415cbba1-4786-433d-9865-45946c12088b)
+
+![LGBT-workplace](https://github.com/user-attachments/assets/b258007e-9bf3-4d76-aeb4-7713780d1b22)
