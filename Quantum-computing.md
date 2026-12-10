@@ -49,3 +49,10 @@
 ![quantum-computing-for-enterprise](https://github.com/user-attachments/assets/87a8ae45-e27b-4dd0-8aeb-194d3a8f8967)
 
 ![IBM-Building-Quantum-Computers](https://github.com/user-attachments/assets/16e9afda-86c6-4559-b61c-1f2d44b37ab5)
+
+![image-1](https://github.com/user-attachments/assets/f8f2d53f-f9ae-43d2-8902-3a08f71008e1)
+
+![career-employees-diversity](https://github.com/user-attachments/assets/23249048-c8a5-47a4-aefb-1f424e0d3783)
+
+![home-career-after-work](https://github.com/user-attachments/assets/7c2ef8c1-441e-432c-9593-4355a34ccbe7)
+
