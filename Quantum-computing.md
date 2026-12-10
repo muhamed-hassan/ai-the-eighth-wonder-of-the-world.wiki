@@ -35,3 +35,9 @@
 ![hero-image fit_lim v1709587610](https://github.com/user-attachments/assets/380c3ec0-b273-4ee8-8330-f418e1be3b46)
 
 ![Superconducting-Quantum-Computer](https://github.com/user-attachments/assets/beacb3ed-55b4-45a9-a4ac-9444c6715a7f)
+
+![quantum-computing-a](https://github.com/user-attachments/assets/7afc0b44-4d59-4f5d-9ea5-72ec0dc2f019)
+
+![quantum-computing-for-enterprise](https://github.com/user-attachments/assets/87a8ae45-e27b-4dd0-8aeb-194d3a8f8967)
+
+![IBM-Building-Quantum-Computers](https://github.com/user-attachments/assets/16e9afda-86c6-4559-b61c-1f2d44b37ab5)
