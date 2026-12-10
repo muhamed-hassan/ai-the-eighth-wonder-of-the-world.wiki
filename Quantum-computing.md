@@ -66,8 +66,6 @@
 
 ![Defending-LGBTQ](https://github.com/user-attachments/assets/0a2eb6d3-7138-40bb-996f-af8844ee87cd)
 
-![images](https://github.com/user-attachments/assets/17c52fad-e5f2-444a-a83a-141661d88696)
-
 ![LGBTQ-friendly-workplace](https://github.com/user-attachments/assets/415cbba1-4786-433d-9865-45946c12088b)
 
 ![LGBT-workplace](https://github.com/user-attachments/assets/b258007e-9bf3-4d76-aeb4-7713780d1b22)
