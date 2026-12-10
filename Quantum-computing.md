@@ -16,7 +16,11 @@
 
 ![WIQ-Bit-Qubit](https://github.com/user-attachments/assets/a28476e8-67f6-4e64-91f4-9054c3068af0)
 
-![a-cool-guide-to-quantum-computing-v0-xxhpycan5jwb1](https://github.com/user-attachments/assets/55232d6c-4ff5-4135-a3d6-c314752c1c45)
+![Photonic-Quantum-Computer-Exploded-View](https://github.com/user-attachments/assets/04ceeb46-a6f2-472e-9dbd-b58fdfb105c2)
+
+![Building-a-Quantum-Computer-From-Components](https://github.com/user-attachments/assets/1b0870ba-12d4-410d-ae5a-b1c0faf8f087)
+
+![Neutral-Atom-Quantum-Computer-Exploded-View](https://github.com/user-attachments/assets/ef7f0532-5c74-4d85-8f69-a514ea465fe6)
 
 ![1000x-1](https://github.com/user-attachments/assets/e3ff8d06-2aa8-47cd-b16e-05651b365c5e)
 
