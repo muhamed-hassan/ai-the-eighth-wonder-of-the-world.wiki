@@ -46,6 +46,12 @@
 
 ![quantum-computing-a](https://github.com/user-attachments/assets/7afc0b44-4d59-4f5d-9ea5-72ec0dc2f019)
 
+![infographic-comparing-six](https://github.com/user-attachments/assets/72736f83-80f0-441c-b505-2df1c758def9)
+
+![Bachelors-in-Quantum-](https://github.com/user-attachments/assets/748950fa-9817-4ae3-9327-c008065143d6)
+
+![How to Gain Practical](https://github.com/user-attachments/assets/5b400040-d57f-49dc-8094-85897edbecc1)
+
 ![quantum-computing-for-enterprise](https://github.com/user-attachments/assets/87a8ae45-e27b-4dd0-8aeb-194d3a8f8967)
 
 ![IBM-Building-Quantum-Computers](https://github.com/user-attachments/assets/16e9afda-86c6-4559-b61c-1f2d44b37ab5)
