@@ -16,6 +16,14 @@
 
 ![WIQ-Bit-Qubit](https://github.com/user-attachments/assets/a28476e8-67f6-4e64-91f4-9054c3068af0)
 
+![1796051182791_](https://github.com/user-attachments/assets/d9059eba-3c7b-4924-895f-57d9f78f3908)
+
+![comparison-of-a-classical-computer-processor-and-a-quantum](https://github.com/user-attachments/assets/c481494b-c8e0-4085-b3a7-2042b109ccbd)
+
+![Chat_GPT_Image](https://github.com/user-attachments/assets/731a3eb0-0c57-409e-a473-a74327f32d90)
+
+![image-4 ^-X](https://github.com/user-attachments/assets/9826eb9d-b94d-4ffb-a1d1-f53e80e31664)
+
 ![Photonic-Quantum-Computer-Exploded-View](https://github.com/user-attachments/assets/04ceeb46-a6f2-472e-9dbd-b58fdfb105c2)
 
 ![Building-a-Quantum-Computer-From-Components](https://github.com/user-attachments/assets/1b0870ba-12d4-410d-ae5a-b1c0faf8f087)
